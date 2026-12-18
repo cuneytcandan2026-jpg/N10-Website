@@ -28,6 +28,7 @@ const mime = {
   '.mp4': 'video/mp4',
   '.webm': 'video/webm',
   '.mov': 'video/quicktime',
+  '.pdf': 'application/pdf',
 };
 
 http.createServer((req, res) => {
